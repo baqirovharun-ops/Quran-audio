@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#09090B" />
+  <rect x="34" y="34" width="444" height="444" rx="84" fill="none" stroke="#E5C158" stroke-opacity="0.22" stroke-width="2" />
+  <!-- Minimalist 8-point geometric star (Rub el Hizb motif) -->
+  <g transform="translate(256 256)">
+    <rect x="-86" y="-86" width="172" height="172" rx="12" fill="none" stroke="#E5C158" stroke-width="10" />
+    <rect x="-86" y="-86" width="172" height="172" rx="12" fill="none" stroke="#E5C158" stroke-width="10" transform="rotate(45)" />
+    <circle cx="0" cy="0" r="34" fill="#E5C158" fill-opacity="0.16" stroke="#E5C158" stroke-width="6" />
+    <!-- Subtle inner play glyph suggesting audio recitation -->
+    <path d="M-9 -14 L15 0 L-9 14 Z" fill="#F5F5F0" />
+  </g>
+</svg>

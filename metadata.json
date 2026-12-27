@@ -1,0 +1,6 @@
+{
+  "name": "Tilavət — Quran Audio",
+  "description": "Mişari Rəşid Əl-Əfasinin tilavəti ilə seçilmiş 18 surədən ibarət minimalist Quran audio pleyeri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
